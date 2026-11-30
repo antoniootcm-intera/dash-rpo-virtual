@@ -1315,7 +1315,7 @@
       ]
     }
   ],
-  "hs_last_updated": "28/11/2026, 18:00:06",
+  "hs_last_updated": "30/11/2026, 18:00:06",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7548,7 +7548,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "28/11/2026, 18:00:09",
+  "hs_last_updated2": "30/11/2026, 18:00:09",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -7731,7 +7731,7 @@
     {
       "metaAbordagens": 0,
       "metaReunioes": 11,
-      "abordagensOverride": null
+      "abordagensOverride": 35
     },
     {
       "metaAbordagens": 0,
@@ -7988,5 +7988,5 @@
     }
   ],
   "active_tab": "metasemanal",
-  "snapshot_at": "2026-11-28T21:00:11.109Z"
+  "snapshot_at": "2026-11-30T21:00:11.055Z"
 }
