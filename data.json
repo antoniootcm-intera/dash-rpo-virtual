@@ -1315,7 +1315,7 @@
       ]
     }
   ],
-  "hs_last_updated": "30/11/2026, 18:00:06",
+  "hs_last_updated": "01/12/2026, 18:00:09",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7548,7 +7548,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "30/11/2026, 18:00:09",
+  "hs_last_updated2": "01/12/2026, 18:00:12",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -7987,6 +7987,6 @@
       "obs": "Indicação Renner. Depende de aprovação da TI, depois piloto. 20k sem / 26k com impulsionamento."
     }
   ],
-  "active_tab": "metasemanal",
-  "snapshot_at": "2026-11-30T21:00:11.055Z"
+  "active_tab": "base",
+  "snapshot_at": "2026-12-01T21:00:13.920Z"
 }
