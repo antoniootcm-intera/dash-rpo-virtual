@@ -1187,10 +1187,15 @@
     {
       "id": "67100279128",
       "name": "Indigo | OUT",
-      "amount": 0,
+      "amount": 26000,
       "stageId": "1397554094",
       "created": "2026-10-29",
       "notes": [
+        {
+          "body": "Valor da oportunidade definido em 02/12/2026: R$ 26 mil/mês (RPO Virtual com impulsionamento, até 80 vagas operacionais/mês, trimestral). Homologação: aguardando cadastro de fornecedor com suprimentos.",
+          "timestamp": "2026-12-02T19:53:29.676Z",
+          "author": ""
+        },
         {
           "body": "Reunião realizada em 29/10/2026 com Guilherme Moraes (Gerente de R&S, ex-Renner). Veio buscando RPO tradicional; RPO Virtual apresentado brevemente. Propostas de RPO tradicional e RPO Virtual enviadas em 29/10/2026, com foco no RPO Virtual.\nGravação tl;dv: https://tldv.io/app/meetings/6ae3587f3ce5e50013ecef6f\nContexto\nVagas operacionais em volume, espalhadas pelo Brasil; maioria pede CNH (operador/manobrista habilitado).\nNovas coordenadoras no time: Débora e Keila.\nAtração e marca empregadora ainda pouco maduras.\nReferência dele de RPO tradicional na Renner: cerca de 30 vagas operacionais simultâneas.\nProposta\nRPO Virtual: até 80 vagas operacionais por mês; recomendado com impulsionamento (R$ 26 mil/mês); sem impulsionamento R$ 20 mil/mês.\nSem integração nativa: a recrutadora INTERA lança os finalistas no ATS deles.\nPróximos passos\nHomologação: Guilherme reenvia o modelo de cadastro para abrir chamado com suprimentos.\nGuilherme vai falar com a Raquel (Renner) sobre a inauguração de Petrolina.",
           "timestamp": "2026-10-29T17:27:38.704Z",
@@ -1303,10 +1308,15 @@
     {
       "id": "68715796649",
       "name": "Smart Fit | Felipe | OUT",
-      "amount": 0,
-      "stageId": "1397554093",
+      "amount": 26000,
+      "stageId": "1397554094",
       "created": "2026-11-25",
       "notes": [
+        {
+          "body": "Oportunidade criada em 02/12/2026: card movido para Proposta enviada (OPP). Proposta enviada em 25/11 (Resumo + DocSend): R$ 26 mil/mês para até 80 vagas simultâneas, plano trimestral com impulsionamento. Sem budget pré-aprovado (2026 no RH global, 2027 em desenho); abertura para começar agora e pagar no próximo semestre ou parcelar, ou teste regional menor. Conversa de 30 min prevista para 07/12. Convite Case Renner (09/12) enviado em 02/12.",
+          "timestamp": "2026-12-02T19:53:29.127Z",
+          "author": ""
+        },
         {
           "body": "Reunião RPO Virtual, 25/11/2026, 11h. Felipe Casale (Smart Fit), Antônio Marçal e Paula Morais.\nGravação tl;dv: https://tldv.io/app/meetings/6b06e9ab0083bf001397997d\nOrigem: Alline Pina (Gerente de TA corporativo) passou o contato do Felipe em 18/11, depois da call de RPO tradicional de 17/11. Telefone informado por Alline: 11 97622-6132. Felipe já recebia nossos emails de prospecção.\nEstrutura (call + anotações)\nSmart Fit: recrutamento centralizado, 8 analistas. Gerentes de unidade indicam e participam.\nExpansão: 1 coordenação, 2 analistas dedicados e mais 3 que apoiam as regionais.\nBio Ritmo e Nation: 3 analistas (anotação).\nProgramas de entrada: 2 analistas (anotação).\nCélula de triagem feita por aprendizes.\nVolume\n~800 vagas/mês: ~650 de reposição e ~150 de inauguração (na call, Paula estimou ~140 de inauguração).\n1.700+ vagas e 120 unidades inauguradas em 2026. Extensão de horário em unidades de SP aumentou as posições.\nSistemas\nHCM Oracle. ATS 99jobs (anotação). Controle em Google Sheets.\nIdeia: usar o HCM só para admissão e ter um parceiro na etapa inicial.\nSem API oficial da Meta, com bloqueios recorrentes de WhatsApp.\nColetivas presenciais: 2 a 4 por mês em cada polo, além das online.\nDores\n1: atração e topo de funil. Quer arrumar a própria etapa antes de discutir a admissão.\n2: admissão, feita por outro time. Demora e desistência. O SLA alto vem da admissão, não da seleção.\nOnde encaixa: Felipe sugeriu deixar as vagas de capital com o RPOv e o time nas praças complexas (citou uma unidade em BH e Patos de Minas).\nComercial\nFalado: R$20k/mês por 80 vagas simultâneas, sem impulsionamento, plano trimestral. Valor com impulsionamento foi mostrado na tela, não falado.\nPaula sugeriu piloto com 1 ou 2 RPOv, com início em uma semana, e deixou aberto pagar no próximo semestre ou parcelado.\nFelipe perguntou por teste menor, regional, de 2 a 3 meses. Ficou em aberto.\nSem budget pré-aprovado: 2026 ficou no RH global, 2027 em desenho. Pensa em dividir o custo com a operação.\nConcorrente: Diga aí, a que mais gostaram até agora. Felipe passou por Loggi e Pão de Açúcar.\nPróximos passos\n30/11 (tentativa) ou 01/12: Felipe fala com a diretora.\n02/12: Paula chama Felipe no WhatsApp.\n07/12: conversa de 30 min, horário a definir.\nDe 02 a 04/12 Felipe está com o time do Brasil inteiro, sem agenda.",
           "timestamp": "2026-11-25T14:00:00Z",
@@ -1315,7 +1325,7 @@
       ]
     }
   ],
-  "hs_last_updated": "01/12/2026, 18:00:09",
+  "hs_last_updated": "02/12/2026, 18:00:06",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7548,7 +7558,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "01/12/2026, 18:00:12",
+  "hs_last_updated2": "02/12/2026, 18:00:10",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -7893,6 +7903,9 @@
     "19": {
       "agOut": 1,
       "realOut": 2
+    },
+    "20": {
+      "agOut": 1
     }
   },
   "forecast_deals": [
@@ -7985,8 +7998,28 @@
       "expectativa": "Mais de 30 dias",
       "temperatura": "Frio",
       "obs": "Indicação Renner. Depende de aprovação da TI, depois piloto. 20k sem / 26k com impulsionamento."
+    },
+    {
+      "cliente": "Smart Fit",
+      "canal": "OUT",
+      "prazo": "3 meses",
+      "mrr": 26000,
+      "valor": 78000,
+      "expectativa": "30 dias",
+      "temperatura": "Morno",
+      "obs": "Proposta 25/11: R$ 26 mil/mês, até 80 vagas, trimestral com impulsionamento. Sem budget aprovado (2026 no global, 2027 em desenho); dá para começar agora e pagar no próximo semestre. Felipe leva à diretora; conversa em 07/12."
+    },
+    {
+      "cliente": "Indigo",
+      "canal": "OUT",
+      "prazo": "3 meses",
+      "mrr": 26000,
+      "valor": 78000,
+      "expectativa": "30 dias",
+      "temperatura": "Morno",
+      "obs": "Proposta 29/10: R$ 26 mil/mês com impulsionamento, até 80 vagas operacionais. Guilherme (ex-Renner) reenviando cadastro para suprimentos (homologação)."
     }
   ],
-  "active_tab": "base",
-  "snapshot_at": "2026-12-01T21:00:13.920Z"
+  "active_tab": "metas",
+  "snapshot_at": "2026-12-02T21:00:12.761Z"
 }
