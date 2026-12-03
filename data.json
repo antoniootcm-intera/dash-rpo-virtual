@@ -1325,7 +1325,7 @@
       ]
     }
   ],
-  "hs_last_updated": "02/12/2026, 18:00:06",
+  "hs_last_updated": "03/12/2026, 18:00:06",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7307,7 +7307,7 @@
       "id": "65580547107",
       "name": "São Vicente ",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T17:51:35.043Z",
@@ -7389,7 +7389,7 @@
       "id": "65578201723",
       "name": "Roldão Atacadista ",
       "amount": 0,
-      "stageId": "1398904716",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T18:39:51.333Z",
@@ -7459,7 +7459,7 @@
       "id": "65578326186",
       "name": "Unicred ",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T19:08:43.724Z",
@@ -7510,7 +7510,7 @@
       "id": "65578327181",
       "name": "Óticas Diniz ",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T19:37:32.201Z",
@@ -7558,7 +7558,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "02/12/2026, 18:00:10",
+  "hs_last_updated2": "03/12/2026, 18:00:10",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -8020,6 +8020,6 @@
       "obs": "Proposta 29/10: R$ 26 mil/mês com impulsionamento, até 80 vagas operacionais. Guilherme (ex-Renner) reenviando cadastro para suprimentos (homologação)."
     }
   ],
-  "active_tab": "metas",
-  "snapshot_at": "2026-12-02T21:00:12.761Z"
+  "active_tab": "base",
+  "snapshot_at": "2026-12-03T21:00:11.655Z"
 }
