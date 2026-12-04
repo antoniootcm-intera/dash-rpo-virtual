@@ -1323,9 +1323,23 @@
           "author": ""
         }
       ]
+    },
+    {
+      "id": "69022104092",
+      "name": "H&M | Paula | ABM",
+      "amount": 26000,
+      "stageId": "1397554094",
+      "created": "2026-12-03",
+      "notes": [
+        {
+          "body": "Reunião RPO Virtual em 02/12/2026 com Paula Panella (Talent, H&M) e Ana Beatriz (time de Talent). Conduzida por Antônio Marçal. Origem: jantar Recrutar no Varejo (05/11), conta como ABM. Gravação tl;dv: https://tldv.io/app/meetings/6b104e54b3428200130bcd38\n\nContexto: 4 inaugurações em 2025 e 8 em 2026 (Recife e Fortaleza recentes, Tijuca na semana de 07/12); 2027 com várias aberturas (número confidencial). 60 a 80 vagas por loja (assistente de loja, part-time, sem exigência de experiência). Paula e Ana tocam as inaugurações com apoio de consultoria (na transcrição aparece \"Michael\", provavelmente Michael Page, confirmar) e da Deco (RPO parcial, triagem antes das coletivas). Em 2027 a meta é tirar a consultoria e internalizar, por isso o interesse. Na reposição, os gerentes de loja recrutam sozinhos. ATS: SmartRecruiters, que já tem teste com IA (vídeo + ranking), mas não faz contato nem agendamento: esse é o gargalo. Entrevistas coletivas: 4 dias seguidos, 2 sessões por dia (9h e 14h), 2h a 2h30. Desafio principal: disponibilidade para escala rotativa (já operam 5x2).\n\nProposta enviada (rascunho de 03/12, PDF \"Proposta H&M\"): 1 RPO Virtual, até 80 vagas/mês, trimestral. R$ 20 mil/mês sem impulsionamento ou R$ 26 mil/mês com. Condição dita na call: fechando em 2026, 1º mês isento e início pode ser depois; reajuste em 2027. Temporários: fora (já com duas consultorias).\n\nObjeção: aprovação do global, porque investiram no teste com IA do SmartRecruiters. Posicionar como complementar (contato, engajamento e agendamento).\n\nPróximos passos: Paula leva a proposta para a revisão de budget e a estrutura de Talent 2027. Ela tenta agenda com a diretora de RH ainda em 2026; se não der, início de janeiro, com Paula Morais. Paula sai de férias em meados de dezembro. Convite para o Case Renner (09/12) em rascunho.",
+          "timestamp": "2026-12-03T21:28:39.265Z",
+          "author": ""
+        }
+      ]
     }
   ],
-  "hs_last_updated": "03/12/2026, 18:00:06",
+  "hs_last_updated": "04/12/2026, 18:00:05",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -3602,13 +3616,13 @@
       "id": "63327790630",
       "name": "H&M",
       "amount": 0,
-      "stageId": "1398904715",
+      "stageId": "1398903677",
       "created": "2026-07-31",
       "dEntries": {
         "1": "2026-07-31T21:35:59.286Z"
       },
-      "reachedAgendado": false,
-      "agendadoDate": null,
+      "reachedAgendado": true,
+      "agendadoDate": "2026-07-31T21:35:59.286Z",
       "notes": [
         {
           "body": "https://www.linkedin.com/in/paula-panella-342b0a100/?skipRedirect=true",
@@ -7558,7 +7572,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "03/12/2026, 18:00:10",
+  "hs_last_updated2": "04/12/2026, 18:00:08",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -8018,8 +8032,18 @@
       "expectativa": "30 dias",
       "temperatura": "Morno",
       "obs": "Proposta 29/10: R$ 26 mil/mês com impulsionamento, até 80 vagas operacionais. Guilherme (ex-Renner) reenviando cadastro para suprimentos (homologação)."
+    },
+    {
+      "cliente": "H&M",
+      "canal": "ABM",
+      "prazo": "3 meses",
+      "mrr": 26000,
+      "valor": 78000,
+      "expectativa": "Mais de 30 dias",
+      "temperatura": "Morno",
+      "obs": "Reunião 02/12 com Paula Panella e Ana. Proposta 03/12: até 80 vagas/mês, R$ 20 mil sem ou R$ 26 mil com impulsionamento, trimestral; fechando em 2026, 1º mês isento. 60 a 80 vagas por inauguração, várias lojas em 2027, querem tirar a consultoria. Objeção: aprovação do global (já têm teste com IA no SmartRecruiters). Próximo passo: reunião com a diretora de RH ainda em dez ou início de jan, com a Paula Morais."
     }
   ],
-  "active_tab": "base",
-  "snapshot_at": "2026-12-03T21:00:11.655Z"
+  "active_tab": "metas",
+  "snapshot_at": "2026-12-04T21:00:09.691Z"
 }
