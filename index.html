@@ -1007,6 +1007,15 @@ if (!IS_VIEWER && !localStorage.getItem('rpov_forecast_smart_indigo_v1')) {
   saveJSON('rpov_forecast_deals', forecastDeals);
   localStorage.setItem('rpov_forecast_smart_indigo_v1', '1');
 }
+// Inclusão (03/12/2026): H&M, a pedido do Antônio. Proposta enviada após reunião de 02/12 (veio do jantar RnV, ABM).
+if (!IS_VIEWER && !localStorage.getItem('rpov_forecast_hm_v1')) {
+  if (!forecastDeals.some(d => /h ?& ?m/i.test(d.cliente || ''))) {
+    forecastDeals.push({ cliente:'H&M', canal:'ABM', prazo:'3 meses', mrr:26000, valor:78000, expectativa:'Mais de 30 dias', temperatura:'Morno',
+      obs:'Reunião 02/12 com Paula Panella e Ana. Proposta 03/12: até 80 vagas/mês, R$ 20 mil sem ou R$ 26 mil com impulsionamento, trimestral; fechando em 2026, 1º mês isento. 60 a 80 vagas por inauguração, várias lojas em 2027, querem tirar a consultoria. Objeção: aprovação do global (já têm teste com IA no SmartRecruiters). Próximo passo: reunião com a diretora de RH ainda em dez ou início de jan, com a Paula Morais.' });
+  }
+  saveJSON('rpov_forecast_deals', forecastDeals);
+  localStorage.setItem('rpov_forecast_hm_v1', '1');
+}
 const FC_EXPECT = ['Esta semana', 'Próxima semana', '15 dias', '30 dias', 'Mais de 30 dias'];
 const FC_EXPECT_TIT = { 'Esta semana':'Esta semana', 'Próxima semana':'Próxima semana', '15 dias':'Em até 15 dias', '30 dias':'Em até 30 dias', 'Mais de 30 dias':'Depois de 30 dias' };
 const FC_EXPECT_COR = { 'Esta semana':'#2E7D32', 'Próxima semana':'#558B2F', '15 dias':'#A16207', '30 dias':'#C2410C', 'Mais de 30 dias':'#6B7280' };
