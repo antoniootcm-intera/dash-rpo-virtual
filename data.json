@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "hs_last_updated": "06/12/2026, 18:14:01",
+  "hs_last_updated": "07/12/2026, 18:00:06",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7572,7 +7572,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "06/12/2026, 18:14:07",
+  "hs_last_updated2": "07/12/2026, 18:00:09",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -7969,8 +7969,8 @@
       "prazo": "",
       "mrr": 0,
       "valor": 0,
-      "expectativa": "Mais de 30 dias",
-      "temperatura": "Frio",
+      "expectativa": "15 dias",
+      "temperatura": "Quente",
       "obs": "Valor em aberto. Em cadastro de fornecedor, deve demorar."
     },
     {
@@ -8019,8 +8019,8 @@
       "prazo": "3 meses",
       "mrr": 26000,
       "valor": 78000,
-      "expectativa": "30 dias",
-      "temperatura": "Morno",
+      "expectativa": "Mais de 30 dias",
+      "temperatura": "Frio",
       "obs": "Proposta 25/11: R$ 26 mil/mês, até 80 vagas, trimestral com impulsionamento. Sem budget aprovado (2026 no global, 2027 em desenho); dá para começar agora e pagar no próximo semestre. Felipe leva à diretora; conversa em 07/12."
     },
     {
@@ -8029,7 +8029,7 @@
       "prazo": "3 meses",
       "mrr": 26000,
       "valor": 78000,
-      "expectativa": "30 dias",
+      "expectativa": "Próxima semana",
       "temperatura": "Morno",
       "obs": "Proposta 29/10: R$ 26 mil/mês com impulsionamento, até 80 vagas operacionais. Guilherme (ex-Renner) reenviando cadastro para suprimentos (homologação)."
     },
@@ -8044,6 +8044,6 @@
       "obs": "Reunião 02/12 com Paula Panella e Ana. Proposta 03/12: até 80 vagas/mês, R$ 20 mil sem ou R$ 26 mil com impulsionamento, trimestral; fechando em 2026, 1º mês isento. 60 a 80 vagas por inauguração, várias lojas em 2027, querem tirar a consultoria. Objeção: aprovação do global (já têm teste com IA no SmartRecruiters). Próximo passo: reunião com a diretora de RH ainda em dez ou início de jan, com a Paula Morais."
     }
   ],
-  "active_tab": "metas",
-  "snapshot_at": "2026-12-06T21:14:08.833Z"
+  "active_tab": "forecast",
+  "snapshot_at": "2026-12-07T21:00:12.013Z"
 }
