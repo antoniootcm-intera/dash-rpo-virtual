@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "hs_last_updated": "09/12/2026, 18:00:06",
+  "hs_last_updated": "10/12/2026, 18:00:11",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -6133,7 +6133,7 @@
       "id": "64519362371",
       "name": "Spani Atacadista - CONARH",
       "amount": 0,
-      "stageId": "1399081988",
+      "stageId": "1399081991",
       "created": "2026-08-31",
       "dEntries": {
         "1": "2026-08-31T21:22:10.772Z",
@@ -7378,7 +7378,7 @@
       "id": "65580614178",
       "name": "Atakarejo ",
       "amount": 0,
-      "stageId": "1398904716",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T18:13:28.289Z",
@@ -7448,7 +7448,7 @@
       "id": "65580492686",
       "name": "Supermercados BH ",
       "amount": 0,
-      "stageId": "1398904716",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T19:01:21.511Z",
@@ -7499,7 +7499,7 @@
       "id": "65580555695",
       "name": "Unifique | RPO Virtual",
       "amount": 0,
-      "stageId": "1398904716",
+      "stageId": "1399081991",
       "created": "2026-10-02",
       "dEntries": {
         "1": "2026-10-02T19:23:15.688Z",
@@ -7555,7 +7555,7 @@
       "id": "65718156802",
       "name": "Le biscuit ",
       "amount": 0,
-      "stageId": "1398904716",
+      "stageId": "1399081991",
       "created": "2026-10-08",
       "dEntries": {
         "1": "2026-10-08T13:46:29.733Z",
@@ -7572,7 +7572,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "09/12/2026, 18:00:10",
+  "hs_last_updated2": "10/12/2026, 18:00:15",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -8044,6 +8044,6 @@
       "obs": "Reunião 02/12 com Paula Panella e Ana. Proposta 03/12: até 80 vagas/mês, R$ 20 mil sem ou R$ 26 mil com impulsionamento, trimestral; fechando em 2026, 1º mês isento. 60 a 80 vagas por inauguração, várias lojas em 2027, querem tirar a consultoria. Objeção: aprovação do global (já têm teste com IA no SmartRecruiters). Próximo passo: reunião com a diretora de RH ainda em dez ou início de jan, com a Paula Morais."
     }
   ],
-  "active_tab": "forecast",
-  "snapshot_at": "2026-12-09T21:00:12.452Z"
+  "active_tab": "metas",
+  "snapshot_at": "2026-12-10T21:00:17.943Z"
 }
