@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "hs_last_updated": "17/12/2026, 18:00:07",
+  "hs_last_updated": "18/12/2026, 18:00:05",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -7572,7 +7572,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "17/12/2026, 18:00:10",
+  "hs_last_updated2": "18/12/2026, 18:00:08",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -8045,5 +8045,5 @@
     }
   ],
   "active_tab": "metas",
-  "snapshot_at": "2026-12-17T21:00:12.457Z"
+  "snapshot_at": "2026-12-18T21:00:10.397Z"
 }
