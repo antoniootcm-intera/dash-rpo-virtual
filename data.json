@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "hs_last_updated": "20/12/2026, 18:00:05",
+  "hs_last_updated": "21/12/2026, 18:00:06",
   "mrr_overrides": {
     "total": {
       "value": 93000,
@@ -6207,7 +6207,7 @@
       "id": "64519498407",
       "name": "7LM Empreendimentos Imobiliarios | CONARH",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-09-01",
       "dEntries": {
         "1": "2026-09-01T12:57:40.765Z",
@@ -6238,7 +6238,7 @@
       "id": "64519498574",
       "name": "Arezzo&co | CONARH",
       "amount": 0,
-      "stageId": "1399081988",
+      "stageId": "1399081991",
       "created": "2026-09-01",
       "dEntries": {
         "1": "2026-09-01T12:59:11.054Z",
@@ -6423,14 +6423,14 @@
       "id": "64524540180",
       "name": "Certel | CONARH",
       "amount": 0,
-      "stageId": "1398903677",
+      "stageId": "1399081991",
       "created": "2026-09-01",
       "dEntries": {
         "1": "2026-09-01T15:08:50.782Z",
         "2": "2026-09-21T12:52:13.806Z"
       },
-      "reachedAgendado": true,
-      "agendadoDate": "2026-09-01T15:08:50.782Z",
+      "reachedAgendado": false,
+      "agendadoDate": null,
       "notes": [
         {
           "body": "Agendado para o dia 06/10",
@@ -6661,7 +6661,7 @@
       "id": "64519394433",
       "name": "Felicio Vigorito",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-09-01",
       "dEntries": {
         "1": "2026-09-01T19:57:57.678Z",
@@ -6797,7 +6797,7 @@
       "id": "64575224455",
       "name": "Grupo Mateus | CONARH",
       "amount": 0,
-      "stageId": "1399081987",
+      "stageId": "1399081991",
       "created": "2026-09-02",
       "dEntries": {
         "1": "2026-09-02T14:16:23.590Z",
@@ -7572,7 +7572,7 @@
       ]
     }
   ],
-  "hs_last_updated2": "20/12/2026, 18:00:07",
+  "hs_last_updated2": "21/12/2026, 18:00:09",
   "hs_overrides2": {
     "62639556404": {
       "canal": "NF"
@@ -8045,5 +8045,5 @@
     }
   ],
   "active_tab": "metas",
-  "snapshot_at": "2026-12-20T21:00:09.481Z"
+  "snapshot_at": "2026-12-21T21:00:10.783Z"
 }
